@@ -42,7 +42,7 @@ Welcome to open an issue or make a pull request!
 * LLMRec: Benchmarking Large Language Models on Recommendation Task, arxiv 2023, [\[paper\]](https://arxiv.org/pdf/2308.12241),[\[code\]](https://github.com/williamliujl/LLMRec) ⭐ 64 | 🐛 3 | 🌐 Python | 📅 2023-08-19.
 * ReLLa: Retrieval-enhanced Large Language Models for Lifelong Sequential Behavior Comprehension in Recommendation, arxiv 2024, [\[paper\]](https://arxiv.org/pdf/2308.11131) [\[code\]](https://github.com/LaVieEnRose365/ReLLa) ⭐ 58 | 🐛 5 | 🌐 Jupyter Notebook | 📅 2024-03-08
 * E4SRec: An Elegant Effective Efficient Extensible Solution of Large Language Models for Sequential Recommendation, arxiv 2023, [\[paper\]](https://arxiv.org/pdf/2312.02443), [\[code\]](https://github.com/HestiaSky/E4SRec/) ⭐ 56 | 🐛 7 | 🌐 Python | 📅 2024-01-24.
-* Large Language Models Enhanced Sequential Recommendation for Long-tail User and Item, arxiv 2024, [\[paper\]](http://arxiv.org/pdf/2405.20646), [\[code\]](https://github.com/liuqidong07/LLM-ESR) ⭐ 55 | 🐛 2 | 🌐 Python | 📅 2026-06-20
+* Large Language Models Enhanced Sequential Recommendation for Long-tail User and Item, arxiv 2024, [\[paper\]](http://arxiv.org/pdf/2405.20646), [\[code\]](https://github.com/liuqidong07/LLM-ESR) ⭐ 56 | 🐛 2 | 🌐 Python | 📅 2026-06-20
 * Large Language Model Empowered Embedding Generator for Sequential Recommendation, arxiv 2024, [\[paper\]](http://arxiv.org/pdf/2409.19925), [\[code\]](https://github.com/liuqidong07/LLMEmb) ⭐ 55 | 🐛 6 | 🌐 Python | 📅 2025-03-13
 * Prompt Distillation for Efficient LLM-based Recommendation, CIKM 2023, [\[paper\]](https://lileipisces.github.io/files/CIKM23-POD-paper.pdf), [\[code\]](https://github.com/lileipisces/POD) ⭐ 52 | 🐛 2 | 🌐 Python | 📅 2025-01-24.
 * Sequential Recommendation with Latent Relations based on Large Language Model, SIGIR 2024, [\[paper\]](https://arxiv.org/pdf/2403.18348), [\[code\]](https://github.com/ysh-1998/lrd) ⭐ 45 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-11-03.
@@ -158,7 +158,7 @@ Welcome to open an issue or make a pull request!
 
 ### Agent4Rec
 
-* On Generative Agents in Recommendation, arxiv 2023, [\[paper\]](https://arxiv.org/pdf/2310.10108), [\[code\]](https://github.com/LehengTHU/Agent4Rec) ⭐ 508 | 🐛 4 | 🌐 Python | 📅 2024-07-07.
+* On Generative Agents in Recommendation, arxiv 2023, [\[paper\]](https://arxiv.org/pdf/2310.10108), [\[code\]](https://github.com/LehengTHU/Agent4Rec) ⭐ 509 | 🐛 4 | 🌐 Python | 📅 2024-07-07.
 * AlignUSER: Human-Aligned LLM Agents via World Models for Recommender System Evaluation, arxiv 2026, [\[paper\]](https://arxiv.org/pdf/2601.00930).
 * Beyond Static Testbeds: An Interaction-Centric Agent Simulation Platform for Dynamic Recommender Systems, EMNLP 2025, [\[paper\]](https://aclanthology.org/2025.emnlp-main.956).
 * When Large Language Model based Agent Meets User Behavior Analysis: A Novel User Simulation Paradigm, arxiv 2023, [\[paper\]](https://arxiv.org/pdf/2306.02552).
@@ -234,4 +234,4 @@ Welcome to open an issue or make a pull request!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

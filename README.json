@@ -439,7 +439,7 @@
             "open_issues": 2,
             "owner": "liuqidong07",
             "repo": "LLM-ESR",
-            "stars": 55,
+            "stars": 56,
             "topics": [
               "knowledge-distillation",
               "large-language-models",
@@ -646,7 +646,7 @@
                 "open_issues": 4,
                 "owner": "LehengTHU",
                 "repo": "Agent4Rec",
-                "stars": 508,
+                "stars": 509,
                 "topics": [
                   "llm-based-agent",
                   "recommender-system"
@@ -1227,7 +1227,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:16:17.959Z",
+    "last_updated": "2026-11-29T02:00:13.969Z",
     "original_repository_info": {
       "archived": false,
       "description": " Large Language Model-enhanced Recommender System Papers",
